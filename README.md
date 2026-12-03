@@ -32,7 +32,7 @@ The backend only saves scores for IDs on your Roster, only for known quiz names 
 Read [docs/PRIVACY-AND-FERPA.md](docs/PRIVACY-AND-FERPA.md) before using this with students. Short version: use made-up IDs, keep the ID-to-name list off the spreadsheet, and get your school's approval. This project does not make your use compliant by itself.
 
 ## Contributing
-See [CONTRIBUTING.md](CONTRIBUTING.md). Ideas: new levels, more visuals, accessibility improvements, translations, other grade levels.
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). Ideas: new levels, more visuals, accessibility improvements, translations, other grade levels.
 
 ## License
 MIT. See [LICENSE](LICENSE).
